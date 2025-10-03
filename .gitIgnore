@@ -1,0 +1,3 @@
+# Power BI files to ignore
+*.pbix
+.pbi/
